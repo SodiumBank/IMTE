@@ -1,0 +1,102 @@
+Fatal:
+Traceback (most recent call last):
+  File "C:\Users\danie\Desktop\IMTE\app.py", line 155, in <module>
+    _run()
+    ~~~~^^
+  File "C:\Users\danie\Desktop\IMTE\app.py", line 150, in _run
+    app = App(Session(dlg.result))
+  File "C:\Users\danie\Desktop\IMTE\app.py", line 98, in __init__
+    self._build_ui()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\danie\Desktop\IMTE\app.py", line 118, in _build_ui
+    self.tabs["IMTE"] = IMTEUsageTab(self.nb, self.session); self.nb.add(self.tabs["IMTE"], text="IMTE Usage")
+                        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\danie\Desktop\IMTE\tabs\imte_usage.py", line 174, in __init__
+    self.btn_refresh_cal = ttk.Button(pv, text="Refresh Cal Data…", command=self._refresh_cal_from_gagepack)
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'IMTEUsageTab' object has no attribute '_refresh_cal_from_gagepack'
+Fatal:
+Traceback (most recent call last):
+  File "app.py", line 155, in <module>
+    _run()
+    ~~~~^^
+  File "app.py", line 150, in _run
+    app = App(Session(dlg.result))
+  File "app.py", line 98, in __init__
+    self._build_ui()
+    ~~~~~~~~~~~~~~^^
+  File "app.py", line 118, in _build_ui
+    self.tabs["IMTE"] = IMTEUsageTab(self.nb, self.session); self.nb.add(self.tabs["IMTE"], text="IMTE Usage")
+                        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "tabs\imte_usage.py", line 175, in __init__
+    self.btn_refresh_cal = ttk.Button(pv, text="Refresh Cal Data…", command=self._refresh_cal_from_gagepack)
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'IMTEUsageTab' object has no attribute '_refresh_cal_from_gagepack'
+Fatal:
+Traceback (most recent call last):
+  File "app.py", line 155, in <module>
+    _run()
+    ~~~~^^
+  File "app.py", line 150, in _run
+    app = App(Session(dlg.result))
+  File "app.py", line 98, in __init__
+    self._build_ui()
+    ~~~~~~~~~~~~~~^^
+  File "app.py", line 118, in _build_ui
+    self.tabs["IMTE"] = IMTEUsageTab(self.nb, self.session); self.nb.add(self.tabs["IMTE"], text="IMTE Usage")
+                        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "tabs\imte_usage.py", line 175, in __init__
+    self.btn_refresh_cal = ttk.Button(pv, text="Refresh Cal Data…", command=self._refresh_cal_from_gagepack)
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'IMTEUsageTab' object has no attribute '_refresh_cal_from_gagepack'
+Fatal:
+Traceback (most recent call last):
+  File "app.py", line 155, in <module>
+    _run()
+    ~~~~^^
+  File "app.py", line 150, in _run
+    app = App(Session(dlg.result))
+  File "app.py", line 98, in __init__
+    self._build_ui()
+    ~~~~~~~~~~~~~~^^
+  File "app.py", line 118, in _build_ui
+    self.tabs["IMTE"] = IMTEUsageTab(self.nb, self.session); self.nb.add(self.tabs["IMTE"], text="IMTE Usage")
+                        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "tabs\imte_usage.py", line 174, in __init__
+    self.btn_refresh_cal = ttk.Button(pv, text="Refresh Cal Data…", command=self._refresh_cal_from_gagepack)
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'IMTEUsageTab' object has no attribute '_refresh_cal_from_gagepack'
+Fatal:
+Traceback (most recent call last):
+  File "app.py", line 156, in <module>
+    _run()
+    ~~~~^^
+  File "app.py", line 151, in _run
+    app = App(Session(dlg.result))
+  File "app.py", line 99, in __init__
+    self._build_ui()
+    ~~~~~~~~~~~~~~^^
+  File "app.py", line 119, in _build_ui
+    self.tabs["IMTE"] = IMTEUsageTab(self.nb, self.session); self.nb.add(self.tabs["IMTE"], text="IMTE Usage")
+                        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "tabs\imte_usage.py", line 245, in __init__
+    ttk.Button(cmd, text="Save (Enter)", command=self.save).pack(side="left")
+                                                 ^^^^^^^^^
+AttributeError: 'IMTEUsageTab' object has no attribute 'save'. Did you mean: 'slaves'?
+Fatal:
+Traceback (most recent call last):
+  File "app.py", line 156, in <module>
+    _run()
+    ~~~~^^
+  File "app.py", line 151, in _run
+    app = App(Session(dlg.result))
+  File "app.py", line 99, in __init__
+    self._build_ui()
+    ~~~~~~~~~~~~~~^^
+  File "app.py", line 119, in _build_ui
+    self.tabs["IMTE"] = IMTEUsageTab(self.nb, self.session); self.nb.add(self.tabs["IMTE"], text="IMTE Usage")
+                        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "tabs\imte_usage.py", line 245, in __init__
+    ttk.Button(cmd, text="Save (Enter)", command=self.save).pack(side="left")
+                                                 ^^^^^^^^^
+AttributeError: 'IMTEUsageTab' object has no attribute 'save'. Did you mean: 'slaves'?

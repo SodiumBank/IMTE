@@ -1,0 +1,19 @@
+Process_ID,Short_Code,Process_Name,Parent_ID,Level,Type,Owner_Role,R_Responsible,A_Accountable,C_Consulted,I_Informed,Primary_System,Owner_Parent
+P000,OTD,Order-to-Delivery: Make & Deliver PCB,,0,Core Value Stream,Production Manager,"Manufacturing, Supply Chain",GM/COO,"Quality, Engineering, Program Mgmt","Finance, Sales",NetSuite,
+P010,QUO,Quote & Contract Review,P000,1,Core,Program Manager,Sales/PM,GM/COO,"Quality, Engineering","Finance, Ops",NetSuite,
+P020,NPI,NPI / DFM & Build Planning,P000,1,Core,Manufacturing Engineering,Mfg Eng,PM,"Quality, Test, Supply Chain",Production,Jira/PLM,
+P030,PUR,Purchasing & Supplier Management,P000,1,Core,Supply Chain Manager,Buyers,Supply Chain Mgr,"PM, Engineering, Quality",AP/Finance,NetSuite,
+P040,REC,Receiving & Incoming Inspection,P000,1,Core,Quality/Receiving Lead,Receiving,Quality Manager,Supply Chain,Warehouse,NetSuite,
+P050,SMT,SMT Print-Place-Reflow (Leaded/Lead-free),P000,1,Core,SMT Supervisor,SMT Ops,Production Manager,"Quality, Mfg Eng",EHS,MES/Line PC,
+P051,CHG,SMT Paste Changeover (Pb ⇄ Pb-Free),P050,2,Support,SMT Supervisor,SMT Tech,Quality,Mfg Eng,EHS,SOP/Records,
+P060,XRY,X-Ray Inspection of PCBs,P000,1,Core,Quality Inspector,Inspector,Quality Manager,"Mfg Eng, Test",Production,X-Ray System,
+P070,THT,"Through-Hole, Hand Solder, Rework",P000,1,Core,Cell Lead,Assemblers,Production Manager,Quality,Planning,MES,
+P080,TEST,Functional Test & Validation,P000,1,Core,Test Engineer,Techs,Test Lead,"Quality, Mfg Eng",PM,MES,
+P090,ECO,Engineering Change (ECR/ECN/ECO),P000,1,Support,Engineering Manager,Design Eng,Eng Mgr,"Quality, PM, Supply Chain",Production,PLM,
+P100,IMTE,Calibration & IMTE Control,P000,1,Support,Quality Manager,Cal Tech,Quality Manager,"Production, Test",All,IMTE Logger,
+P110,NCR,"Nonconformance, MRB & 8D",P000,1,Management,Quality Manager,Quality,MRB Chair,"Mfg Eng, Production, Supply Chain",PM,QMS,
+P120,SHP,"Shipping, Export & Delivery",P000,1,Core,Shipping Lead,Shipper,PM,Quality,Finance,NetSuite,
+P130,GPR,Government Property & NASA 1018,P000,1,Support,Property Admin,Property Admin,Compliance,"PM, Finance",Quality,Deltek/NetSuite,
+P070.01,THT.02,Hand Solder - Lead  - Preheater,P070,2,Operational,Cell Lead,,,,,,Cell Lead
+P070.02,THT.02,Hand Solder - Lead  - No Preheater,P070,2,Operational,,,,,,,
+P040.01,Kit,Kit,P040,2,Operational,Quality/Receiving Lead,,,,,,Quality/Receiving Lead

@@ -1,0 +1,10 @@
+{
+  "upstream_listen_port": 50100,
+  "downstream_host": "127.0.0.1",
+  "downstream_port": 50200,
+  "log_csv": "hermes_events.csv",
+  "workbook_path": "Master_SIPOC_v0.5.xlsx",
+  "process_id": "P050",
+  "machine_name": "SMT Reflow",
+  "append_to_workbook": true
+}

@@ -1,0 +1,8 @@
+username,cert_code,cert_name,issued,expires,inspector_enabled
+nate.bratton,IPC/WHMA-A-620,IPC/WHMA-A-620,,2027-080-08,true
+nate.bratton,ESD,ESD ANSI S20.20,,8/8/2027,true
+ray.margie,ESD,ESD ANSI S20.20,8/8/2025,1/16/2027,true
+ray.margie,NASA-STD-8739.1/6,NASA-STD-8739.1/6,8/1/2025,5/3/2026,true
+ray.margie,IPC/WHMA-A-620,IPC/WHMA-A-620,8/1/2025,8/9/2025,false
+dan.brown,ESD,ESD ANSI S20.20,,,false
+admin,ESD,ESD ANSI S20.20,2025-08-01,2026-04-11,false
